@@ -112,6 +112,7 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0049-group-anagrams) |
 | [0078-subsets](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0078-subsets) |
@@ -302,6 +303,7 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0078-subsets) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Combinatorics
