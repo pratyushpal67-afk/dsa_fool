@@ -91,6 +91,7 @@
 | [0013-roman-to-integer](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0049-group-anagrams) |
+| [0214-shortest-palindrome](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0214-shortest-palindrome) |
 | [0389-find-the-difference](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0389-find-the-difference) |
 | [0402-remove-k-digits](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0424-longest-repeating-character-replacement) |
@@ -463,4 +464,28 @@
 |  |
 | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Rolling Hash
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0214-shortest-palindrome) |
+## String Matching
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0214-shortest-palindrome) |
+## Hash Function
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0214-shortest-palindrome) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
