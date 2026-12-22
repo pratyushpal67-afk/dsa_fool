@@ -119,6 +119,7 @@
 | [0041-first-missing-positive](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0128-longest-consecutive-sequence) |
 | [0204-count-primes](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0204-count-primes) |
@@ -170,6 +171,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0907-sum-of-subarray-minimums](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0907-sum-of-subarray-minimums) |
 | [1510-stone-game-iv](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1510-stone-game-iv) |
@@ -430,6 +432,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0860-lemonade-change) |
