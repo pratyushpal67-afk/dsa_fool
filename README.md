@@ -126,6 +126,7 @@
 | [0239-sliding-window-maximum](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0260-single-number-iii) |
 | [0347-top-k-frequent-elements](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0347-top-k-frequent-elements) |
+| [0455-assign-cookies](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0523-continuous-subarray-sum) |
@@ -223,6 +224,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0005-longest-palindromic-substring) |
 | [0143-reorder-list](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0143-reorder-list) |
+| [0455-assign-cookies](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0876-middle-of-the-linked-list) |
 | [2000-reverse-prefix-of-word](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/2000-reverse-prefix-of-word) |
@@ -346,6 +348,7 @@
 | [0220-contains-duplicate-iii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0220-contains-duplicate-iii) |
 | [0347-top-k-frequent-elements](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0389-find-the-difference) |
+| [0455-assign-cookies](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0455-assign-cookies) |
 | [0692-top-k-frequent-words](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0692-top-k-frequent-words) |
 | [3731-find-missing-elements](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3731-find-missing-elements) |
 ## Bucket Sort
@@ -427,6 +430,7 @@
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0402-remove-k-digits) |
+| [0455-assign-cookies](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0455-assign-cookies) |
 | [1323-maximum-69-number](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1323-maximum-69-number) |
 ## Prefix Sum
 |  |
@@ -488,4 +492,8 @@
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0214-shortest-palindrome) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
