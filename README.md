@@ -96,6 +96,7 @@
 | [0214-shortest-palindrome](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0214-shortest-palindrome) |
 | [0389-find-the-difference](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0389-find-the-difference) |
 | [0402-remove-k-digits](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0402-remove-k-digits) |
+| [0412-fizz-buzz](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0424-longest-repeating-character-replacement) |
 | [0520-detect-capital](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0520-detect-capital) |
 | [0567-permutation-in-string](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0567-permutation-in-string) |
@@ -165,6 +166,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0735-asteroid-collision) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -299,6 +301,7 @@
 | [0204-count-primes](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0319-bulb-switcher) |
+| [0412-fizz-buzz](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0412-fizz-buzz) |
 | [0523-continuous-subarray-sum](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0523-continuous-subarray-sum) |
 | [1154-day-of-the-year](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1154-day-of-the-year) |
 | [1248-count-number-of-nice-subarrays](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1248-count-number-of-nice-subarrays) |
