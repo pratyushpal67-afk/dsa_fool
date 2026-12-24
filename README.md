@@ -120,6 +120,7 @@
 | [0049-group-anagrams](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0055-jump-game) |
+| [0073-set-matrix-zeroes](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0128-longest-consecutive-sequence) |
 | [0204-count-primes](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0204-count-primes) |
@@ -236,6 +237,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0073-set-matrix-zeroes) |
 | [1572-matrix-diagonal-sum](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1572-matrix-diagonal-sum) |
 ## Binary Search Tree
 |  |
@@ -253,6 +255,7 @@
 | [0013-roman-to-integer](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0128-longest-consecutive-sequence) |
 | [0347-top-k-frequent-elements](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0389-find-the-difference) |
