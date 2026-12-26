@@ -132,6 +132,7 @@
 | [0239-sliding-window-maximum](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0260-single-number-iii) |
 | [0347-top-k-frequent-elements](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0503-next-greater-element-ii) |
@@ -179,6 +180,7 @@
 | [0053-maximum-subarray](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0435-non-overlapping-intervals](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0435-non-overlapping-intervals) |
 | [0907-sum-of-subarray-minimums](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0907-sum-of-subarray-minimums) |
 | [1510-stone-game-iv](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1510-stone-game-iv) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -363,6 +365,7 @@
 | [0220-contains-duplicate-iii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0220-contains-duplicate-iii) |
 | [0347-top-k-frequent-elements](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0389-find-the-difference) |
+| [0435-non-overlapping-intervals](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0455-assign-cookies) |
 | [0692-top-k-frequent-words](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0692-top-k-frequent-words) |
 | [3731-find-missing-elements](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3731-find-missing-elements) |
@@ -447,6 +450,7 @@
 | ------- |
 | [0055-jump-game](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0402-remove-k-digits) |
+| [0435-non-overlapping-intervals](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0860-lemonade-change) |
 | [1323-maximum-69-number](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1323-maximum-69-number) |
