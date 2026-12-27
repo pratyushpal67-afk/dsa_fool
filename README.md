@@ -114,6 +114,7 @@
 | [3174-clear-digits](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3174-clear-digits) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3894-traffic-signal-color](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -173,6 +174,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/2181-merge-nodes-in-between-zeros) |
 | [3174-clear-digits](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3174-clear-digits) |
+| [3894-traffic-signal-color](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -322,6 +324,7 @@
 | [3870-count-commas-in-range](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3894-traffic-signal-color) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Backtracking
 |  |
