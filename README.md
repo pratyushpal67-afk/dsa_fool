@@ -162,6 +162,7 @@
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3731-find-missing-elements](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3903-smallest-stable-index-i) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/4061-minimum-queen-moves-to-reach-target) |
@@ -174,6 +175,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/2181-merge-nodes-in-between-zeros) |
 | [3174-clear-digits](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3174-clear-digits) |
+| [3842-toggle-light-bulbs](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
@@ -286,6 +288,7 @@
 | [3483-unique-3-digit-even-numbers](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3483-unique-3-digit-even-numbers) |
 | [3731-find-missing-elements](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3731-find-missing-elements) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3842-toggle-light-bulbs](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
 |  |
 | ------- |
@@ -372,6 +375,7 @@
 | [0455-assign-cookies](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0455-assign-cookies) |
 | [0692-top-k-frequent-words](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0692-top-k-frequent-words) |
 | [3731-find-missing-elements](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/3842-toggle-light-bulbs) |
 ## Bucket Sort
 |  |
 | ------- |
