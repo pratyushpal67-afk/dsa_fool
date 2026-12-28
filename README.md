@@ -35,6 +35,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0145-binary-tree-postorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0672-bulb-switcher-ii) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -84,6 +85,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0672-bulb-switcher-ii) |
 ## String
 |  |
 | ------- |
@@ -225,6 +227,7 @@
 | [0260-single-number-iii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0260-single-number-iii) |
 | [0389-find-the-difference](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0461-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0672-bulb-switcher-ii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/2351-first-letter-to-appear-twice) |
@@ -310,6 +313,7 @@
 | [0319-bulb-switcher](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0412-fizz-buzz) |
 | [0523-continuous-subarray-sum](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0523-continuous-subarray-sum) |
+| [0672-bulb-switcher-ii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0672-bulb-switcher-ii) |
 | [1154-day-of-the-year](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1154-day-of-the-year) |
 | [1248-count-number-of-nice-subarrays](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1248-count-number-of-nice-subarrays) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
