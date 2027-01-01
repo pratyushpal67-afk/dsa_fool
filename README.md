@@ -216,6 +216,7 @@
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/1004-max-consecutive-ones-iii) |
 ## Bit Manipulation
 |  |
@@ -531,4 +532,8 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0455-assign-cookies) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
