@@ -127,6 +127,7 @@
 | [0049-group-anagrams](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0055-jump-game) |
+| [0057-insert-interval](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0057-insert-interval) |
 | [0073-set-matrix-zeroes](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0078-subsets) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/pratyushpal67-afk/dsa_fool/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
